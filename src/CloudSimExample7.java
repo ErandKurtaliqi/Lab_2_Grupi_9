@@ -15,7 +15,6 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.*;
 
-/** Lab 2 variant of the CloudSimExample7 dynamic entity experiment. */
 public final class CloudSimExample7 {
     private static final int ARRIVAL = 10001;
     private static final int SLOT_CHANGED = 10002;
