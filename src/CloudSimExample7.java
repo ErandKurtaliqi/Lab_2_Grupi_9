@@ -303,6 +303,13 @@ public final class CloudSimExample7 {
                 || manager.sites.stream().anyMatch(site -> site.available() < 0)) {
             throw new IllegalStateException("Incomplete run or invalid reservations");
         }
+        for (PinnedBroker broker : manager.brokers) {
+            for (Slot slot : broker.slots) {
+                if (!slot.ready()) {
+                    throw new IllegalStateException("VM never confirmed: " + slot.vm.getId());
+                }
+            }
+        }
     }
 
     private static void writeResults(Path output, String scenario, String policy, Manager manager)

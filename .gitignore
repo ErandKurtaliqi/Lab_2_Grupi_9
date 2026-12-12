@@ -1,0 +1,5 @@
+# Klasat e përpiluara nga run.ps1 -Rebuild
+.cache/
+
+# Rezultatet e riekzekutimit lokal
+rezultatet-riekzekutim/
