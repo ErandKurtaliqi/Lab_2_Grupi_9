@@ -38,7 +38,7 @@ Për ta përpiluar përsëri kodin me një JDK 17 ose më të ri:
 
 ## Demonstrimi në klasë
 
-1. Në `original-example7.log`, gjeni pauzën në t = 200 s, shtimin e `Broker_1` dhe mbylljen normale te stimulimit.
+1. Në `original-example7.log`, gjeni pauzën në t = 200 s, shtimin e `Broker_1` dhe mbylljen normale të simulimit.
 2. Në `burst-adaptive-events.csv`, gjeni dy rreshtat `broker_create` në t = 5 s dhe katër konfirmimet `vm_ready` në t = 5,03 s. ID-të 2 dhe 3 janë përkatësisht DC_A dhe DC_B.
 3. Në `summary.csv`, krahasoni pritjen mesatare, P95 dhe përdorimin fizik të CPU-së mes `fixed2` dhe `adaptive`. Pastaj krahasoni kapacitetin e alokuar të `adaptive` dhe `fixed6` te skenari `calm`.
 
